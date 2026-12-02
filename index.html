@@ -367,46 +367,98 @@
             <p class="mb-3 text-white-50">Explore both activities from one place.</p>
             <div class="row g-4">
                 <div class="col-md-6">
-                    <a class="activity-link d-block h-100 text-decoration-none text-reset" href="https://jpguev.github.io/webdevproj/act1/">
-                        <article class="card project-card h-100 shadow-sm border-0">
-                            <img src="pixx/Screenshot 2026-10-22 192508.png" class="card-img-top" alt="Photo gallery preview">
-                            <div class="card-body">
-                                <h3 class="card-title">Activity 1: Photo Gallery</h3>
-                                <p class="card-text">Browse personal photos, memories, and project highlights.</p>
-                                <span class="btn btn-custom">Open Gallery</span>
+                    <article class="card project-card h-100 shadow-sm border-0">
+                        <img src="pixx/Screenshot 2026-10-22 192508.png" class="card-img-top" alt="Photo gallery preview">
+                        <div class="card-body">
+                            <h3 class="card-title">Activity 1: Photo Gallery</h3>
+                            <p class="card-text">Browse personal photos, memories, and project highlights.</p>
+                            <div class="card-actions d-flex gap-2">
+                                <a class="btn btn-custom" href="https://jpguev.github.io/webdevproj/act1/">Open Gallery</a>
+                                <button class="btn btn-custom" type="button" data-bs-toggle="modal" data-bs-target="#activity1QrModal">View QR</button>
                             </div>
-                        </article>
-                    </a>
+                        </div>
+                    </article>
                 </div>
                 <div class="col-md-6">
-                    <a class="activity-link d-block h-100 text-decoration-none text-reset" href="https://jpguev.github.io/webdevproj/act2/">
-                        <article class="card project-card h-100 shadow-sm border-0">
-                            <img src="pixx/Screenshot 2026-10-22 193922.png" class="card-img-top" alt="Forest conservation preview">
-                            <div class="card-body">
-                                <h3 class="card-title">Activity 2: Environmental Protection</h3>
-                                <p class="card-text">Learn about protecting nature, reducing pollution, and recycling.
-                                </p>
-                                <span class="btn btn-custom">Open Activity</span>
+                    <article class="card project-card h-100 shadow-sm border-0">
+                        <img src="pixx/Screenshot 2026-10-22 193922.png" class="card-img-top" alt="Forest conservation preview">
+                        <div class="card-body">
+                            <h3 class="card-title">Activity 2: Environmental Protection</h3>
+                            <p class="card-text">Learn about protecting nature, reducing pollution, and recycling.</p>
+                            <div class="card-actions d-flex gap-2">
+                                <a class="btn btn-custom" href="https://jpguev.github.io/webdevproj/act2/">Open Activity</a>
+                                <button class="btn btn-custom" type="button" data-bs-toggle="modal" data-bs-target="#activity2QrModal">View QR</button>
                             </div>
-                        </article>
-                    </a>
+                        </div>
+                    </article>
                 </div>
                 <div class="col-md-6">
-                    <a class="activity-link d-block h-100 text-decoration-none text-reset" href="https://jpguev.github.io/webdevproj/act3/">
-                        <article class="card project-card h-100 shadow-sm border-0">
-                            <img src="pixx/naruto.png" class="card-img-top" alt="Forest conservation preview">
-                            <div class="card-body">
-                                <h3 class="card-title">Activity 3: API NARUTO</h3>
-                                <p class="card-text">NARUTO LIST OF CHARACTERS API
-                                </p>
-                                <span class="btn btn-custom">Open Activity</span>
+                    <article class="card project-card h-100 shadow-sm border-0">
+                        <img src="pixx/naruto.png" class="card-img-top" alt="Naruto API preview">
+                        <div class="card-body">
+                            <h3 class="card-title">Activity 3: API NARUTO</h3>
+                            <p class="card-text">NARUTO LIST OF CHARACTERS API</p>
+                            <div class="card-actions d-flex gap-2">
+                                <a class="btn btn-custom" href="https://jpguev.github.io/webdevproj/act3/">Open Activity</a>
+                                <button class="btn btn-custom" type="button" data-bs-toggle="modal" data-bs-target="#activity3QrModal">View QR</button>
                             </div>
-                        </article>
-                    </a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
+
+    <div class="modal fade qr-modal" id="activity1QrModal" tabindex="-1" aria-labelledby="activity1QrTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activity1QrTitle">Activity 1 QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="qr-card">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;data=https://jpguev.github.io/webdevproj/act1/" alt="QR code for Activity 1: Photo Gallery">
+                        <p>Scan to open Activity 1</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade qr-modal" id="activity2QrModal" tabindex="-1" aria-labelledby="activity2QrTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activity2QrTitle">Activity 2 QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="qr-card">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;data=https://jpguev.github.io/webdevproj/act2/" alt="QR code for Activity 2: Environmental Protection">
+                        <p>Scan to open Activity 2</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade qr-modal" id="activity3QrModal" tabindex="-1" aria-labelledby="activity3QrTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="activity3QrTitle">Activity 3 QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="qr-card">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;data=https://jpguev.github.io/webdevproj/act3/" alt="QR code for Activity 3: API Naruto">
+                        <p>Scan to open Activity 3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <footer class="footer-details">
         <div class="container">

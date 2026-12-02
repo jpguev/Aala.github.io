@@ -785,6 +785,46 @@ html[data-theme="light"] .portrait-card img {
     color: var(--bg);
 }
 
+.qr-modal .modal-content {
+   border: 1px solid var(--line);
+   border-radius: 18px;
+   background: var(--bg-card);
+   color: var(--text);
+}
+
+.qr-modal .modal-header {
+   border-bottom: 1px solid var(--line);
+}
+
+.qr-modal .btn-close {
+   filter: var(--close-button-filter, none);
+}
+
+html[data-theme="dark"] .qr-modal .btn-close {
+   --close-button-filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.qr-card {
+   display: inline-flex;
+   flex-direction: column;
+   align-items: center;
+   max-width: 100%;
+   padding: 18px;
+   border-radius: 16px;
+   background: #fff;
+}
+
+.qr-card img {
+   width: min(300px, 100%);
+   height: auto;
+}
+
+.qr-card p {
+   margin: 12px 0 0;
+   color: #222;
+   font-weight: 600;
+}
+
 .contact-card {
     height: 100%;
 }
